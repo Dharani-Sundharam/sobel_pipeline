@@ -1,7 +1,7 @@
 // =============================================================================
 // Module  : sobel_calc.v
 // Project : Tang Nano 4K – Real-Time Sobel Edge Detection Pipeline
-// Author  : Antigravity (for Dharani Sundharam)
+// Author  : Dharani Sundharam
 // Board   : Sipeed Tang Nano 4K (Gowin GW1NSR-LV4C)
 // Toolchain: Gowin EDA (Verilog-2001 compliant)
 //
