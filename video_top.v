@@ -513,19 +513,21 @@ always @(posedge clk) begin
     key_input <= ~key  ;
 end
 
-reg key_flag;
+reg key_flag = 1'b0;
 
 always @(posedge clk or negedge rst_n) begin
-    if (!rst_n)
+    if (!rst_n) begin
         count_20ms_reg <= 'd0;
+        key_flag <= 1'b0;
+    end
     else if(key_input)
         count_20ms_reg <= count_20ms_reg + 'd1 ;
     else if(count_20ms_reg >= count_20ms) begin
-            key_flag = ~key_flag;
-            count_20ms_reg <= 'd0;;
+            key_flag <= ~key_flag;
+            count_20ms_reg <= 'd0;
     end
     else
-        count_20ms_reg <= 'd0;;
+        count_20ms_reg <= 'd0;
 end
 
 endmodule
