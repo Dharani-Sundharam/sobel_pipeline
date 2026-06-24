@@ -186,9 +186,11 @@ begin
 end 
 
 // Camera reset
+// Cold boot fix: hold reset until BOTH PLLs have locked.
+// mem_pll_lock ensures HyperRAM calibration completes before the pipeline starts.
 Reset_Sync u_Reset_Sync (
   .resetn(sys_resetn),
-  .ext_reset(I_rst_n & pll_lock),
+  .ext_reset(I_rst_n & pll_lock & mem_pll_lock),
   .clk(I_clk)
 );
 
@@ -474,13 +476,15 @@ module Reset_Sync (
  output resetn
 );
 
- reg [3:0] reset_cnt = 0;
+ // 8-bit counter = 256 cycles of I_clk (~27MHz) = ~9.5us guaranteed reset hold.
+ // This is long enough for PLLs to stabilize and HyperRAM init to start.
+ reg [7:0] reset_cnt = 0;
  
  always @(posedge clk or negedge ext_reset) begin
      if (~ext_reset)
-         reset_cnt <= 4'b0;
-     else
-         reset_cnt <= reset_cnt + !resetn;
+         reset_cnt <= 8'd0;
+     else if (!resetn)
+         reset_cnt <= reset_cnt + 1'b1;
  end
  
  assign resetn = &reset_cnt;
