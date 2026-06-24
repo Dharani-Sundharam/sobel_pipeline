@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW1NSR-4C" package="QFN48P" speed="6" partNumber="GW1NSR-LV4CQN48PC6/I5"/>
+    <FileList>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\dvi_tx\dvi_tx.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gaussian_blur.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gowin_pllvr\GW_PLLVR.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gowin_pllvr\TMDS_PLLVR.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\line_buffer.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\I2C_Interface.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Controller.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Registers.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_directional.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\nms_thinning.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_overlay.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\syn_code\syn_gen.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\testpattern.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_frame_buffer\video_frame_buffer.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_calc.v" type="verilog"/>
+        <File path="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="global_freq" value="50.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\gwsynthesis\sobel_edge.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="vcc" value="1.2"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

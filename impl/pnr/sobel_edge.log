@@ -1,0 +1,36 @@
+Reading netlist file: "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\gwsynthesis\sobel_edge.vg"
+Parsing netlist file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\gwsynthesis\sobel_edge.vg" completed
+Processing netlist completed
+Reading constraint file: "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_edge.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1132) :  'ch0_vfb_clk_in' was determined to be a clock but was not created.
+WARN  (TA1132) :  'HyperRAM_Memory_Interface_Top_inst/u_hpram_top/clkdiv/CLKOUT.default_gen_clk' was determined to be a clock but was not created.
+WARN  (TA1117) : Can't calculate clocks' relationship between: "I_clk" and "serial_clk"
+WARN  (TA1117) : Can't calculate clocks' relationship between: "I_clk" and "PIXCLK"
+WARN  (TA1117) : Can't calculate clocks' relationship between: "PIXCLK" and "ch0_vfb_clk_in"
+WARN  (TA1117) : Can't calculate clocks' relationship between: "PIXCLK" and "HyperRAM_Memory_Interface_Top_inst/u_hpram_top/clkdiv/CLKOUT.default_gen_clk"
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+WARN  (PR1014) : Generic routing resource will be used to clock signal 'I_clk_d' by the specified constraint. And then it may lead to the excessive delay or skew
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\pnr\sobel_edge.power.html" completed
+Generate file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\pnr\sobel_edge.pin.html" completed
+Generate file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\pnr\sobel_edge.rpt.html" completed
+Generate file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\pnr\sobel_edge.rpt.txt" completed
+Generate file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\pnr\sobel_edge.tr.html" completed
+Wed Jun 24 16:55:52 2026
+
