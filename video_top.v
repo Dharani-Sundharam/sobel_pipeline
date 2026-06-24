@@ -302,7 +302,7 @@ video_overlay #(
 // key_flag=0 → show Sci-Fi HUD Output
 //==============================================
     assign ch0_vfb_clk_in  = key_flag ? I_clk      : PIXCLK;
-    assign ch0_vfb_vs_in   = key_flag ? ~tp0_vs_in : ~hud_vs;
+    assign ch0_vfb_vs_in   = key_flag ? ~tp0_vs_in : hud_vs;
     assign ch0_vfb_de_in   = key_flag ? tp0_de_in  : hud_de;
     assign ch0_vfb_data_in = key_flag ? {tp0_data_r[7:3],tp0_data_g[7:2],tp0_data_b[7:3]}
                                       : hud_rgb;
