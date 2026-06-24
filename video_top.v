@@ -296,21 +296,13 @@ video_overlay #(
     .out_rgb    (hud_rgb)
 );
 
-// Generate a single-cycle active-LOW frame sync pulse from the rising edge
-// of hud_vs. The Gowin Frame Buffer IP (like standard VGA) expects a short
-// pulse on I_vin0_vs_n — NOT a sustained level. hud_vs is a level signal
-// (high during active frame). We capture its rising edge (= start of frame)
-// to produce exactly 1 clock of assertion per frame.
-reg hud_vs_d;
-always @(posedge PIXCLK or negedge sys_resetn)
-    if (!sys_resetn) hud_vs_d <= 1'b0;
-    else             hud_vs_d <= hud_vs;
-
-// hud_frame_sync: active-LOW 1-cycle pulse on rising edge of hud_vs
-wire hud_frame_sync = ~(hud_vs & ~hud_vs_d);
-
+//==============================================
+// Frame-buffer write path
+// key_flag=1 → show colour test pattern
+// key_flag=0 → show Sci-Fi HUD Output
+//==============================================
     assign ch0_vfb_clk_in  = key_flag ? I_clk      : PIXCLK;
-    assign ch0_vfb_vs_in   = key_flag ? ~tp0_vs_in : hud_frame_sync;
+    assign ch0_vfb_vs_in   = key_flag ? ~tp0_vs_in : hud_vs;
     assign ch0_vfb_de_in   = key_flag ? tp0_de_in  : hud_de;
     assign ch0_vfb_data_in = key_flag ? {tp0_data_r[7:3],tp0_data_g[7:2],tp0_data_b[7:3]}
                                       : hud_rgb;
@@ -521,21 +513,19 @@ always @(posedge clk) begin
     key_input <= ~key  ;
 end
 
-reg key_flag = 1'b0;
+reg key_flag;
 
 always @(posedge clk or negedge rst_n) begin
-    if (!rst_n) begin
+    if (!rst_n)
         count_20ms_reg <= 'd0;
-        key_flag <= 1'b0;
-    end
     else if(key_input)
         count_20ms_reg <= count_20ms_reg + 'd1 ;
     else if(count_20ms_reg >= count_20ms) begin
-            key_flag <= ~key_flag;
-            count_20ms_reg <= 'd0;
+            key_flag = ~key_flag;
+            count_20ms_reg <= 'd0;;
     end
     else
-        count_20ms_reg <= 'd0;
+        count_20ms_reg <= 'd0;;
 end
 
 endmodule

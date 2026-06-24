@@ -243,11 +243,7 @@ wire [7:0] gauss_result = gauss_sum[11:4];
 //  blur_vs / blur_href are delayed by 3 clocks to match the blur output
 //  so that downstream modules can use them as their own VS/HREF inputs.
 // ─────────────────────────────────────────────────────────────────────────────
-// Gate on both the pipeline delay AND the latency-corrected HREF so the
-// DE output is ALWAYS strictly clipped to the active pixel window.
-// Without this gate, pix_valid_d2 bleeds 2 pulses into horizontal blanking
-// causing the frame buffer to see more than 640 DE pulses per line → skew.
-wire in_active = pix_valid_d2 & href_sr[1];  // href_sr[1] = pix_href delayed 2 clocks
+wire in_active = pix_valid_d2;
 
 // 3-stage delay chain for VS and HREF
 reg [2:0] vs_sr;
@@ -273,7 +269,7 @@ always @(posedge clk or negedge rst_n) begin
     end else begin
         blur_valid <= in_active;
         blur_vs    <= vs_sr[2];
-        blur_href  <= href_sr[2];   // delayed 3 clocks total (3-stage SR + out reg)
+        blur_href  <= href_sr[2];
         blur_data  <= in_active ? gauss_result : 8'd0;
     end
 end

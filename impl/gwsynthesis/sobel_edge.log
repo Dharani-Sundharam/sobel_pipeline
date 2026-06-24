@@ -1,12 +1,11 @@
 GowinSynthesis start
 Running parser ...
-ERROR (EX5998) : Cannot open Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\line_buffer.v'
-ERROR (EX5998) : Cannot open Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_calc.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\dvi_tx\dvi_tx.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gaussian_blur.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gowin_pllvr\GW_PLLVR.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gowin_pllvr\TMDS_PLLVR.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v'
+Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\line_buffer.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\I2C_Interface.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Controller.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Registers.v'
@@ -16,6 +15,7 @@ Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\v
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\syn_code\syn_gen.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\testpattern.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_frame_buffer\video_frame_buffer.v'
+Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_calc.v'
 Analyzing Verilog file 'C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v'
 Undeclared symbol 'sys_resetn', assumed default net type 'wire'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":148)
 Undeclared symbol 'key_flag', assumed default net type 'wire'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":314)
@@ -25,4 +25,69 @@ WARN  (EX3012) : Empty statement in sequential block("C:\Users\Dharani Sundharam
 WARN  (EX3801) : Parameter 'count_ms' becomes localparam in 'key_flag' with formal parameter declaration list("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":500)
 WARN  (EX3801) : Parameter 'count_20ms' becomes localparam in 'key_flag' with formal parameter declaration list("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":502)
 WARN  (EX3801) : Parameter 'count_500ms' becomes localparam in 'key_flag' with formal parameter declaration list("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":503)
+Compiling module 'video_top'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":9)
+Compiling module 'testpattern'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\testpattern.v":17)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_total'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":153)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_sync'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":154)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_bporch'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":155)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_h_res'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":156)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_total'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":157)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_sync'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":158)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_bporch'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":159)
+WARN  (EX3670) : Actual bit length 16 differs from formal bit length 12 for port 'I_v_res'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":160)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":183)
+Compiling module 'Reset_Sync'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":471)
+Compiling module 'OV2640_Controller'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Controller.v":1)
+Compiling module 'OV2640_Registers'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Registers.v":1)
+WARN  (EX3791) : Expression size 10 truncated to fit in target size 9("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\OV2640_Registers.v":36)
+Compiling module 'I2C_Interface(SID=8'h60)'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\I2C_Interface.v":14)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\I2C_Interface.v":81)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\ov2640\I2C_Interface.v":166)
+Compiling module 'gaussian_blur'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gaussian_blur.v":43)
+Extracting RAM for identifier 'bram0'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gaussian_blur.v":108)
+Extracting RAM for identifier 'bram1'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gaussian_blur.v":109)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gaussian_blur.v":91)
+Compiling module 'sobel_directional'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_directional.v":27)
+Extracting RAM for identifier 'bram0'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_directional.v":79)
+Extracting RAM for identifier 'bram1'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_directional.v":80)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\sobel_directional.v":69)
+Compiling module 'nms_thinning'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\nms_thinning.v":17)
+Compiling module 'video_overlay(THRESHOLD=8'd45)'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_overlay.v":15)
+Compiling module 'key_flag'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":490)
+WARN  (EX3791) : Expression size 31 truncated to fit in target size 30("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":522)
+Compiling module 'Video_Frame_Buffer_Top'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_frame_buffer\video_frame_buffer.v":3014)
+Compiling module '**'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_frame_buffer\video_frame_buffer.v":3013)
+Compiling module 'GW_PLLVR'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gowin_pllvr\GW_PLLVR.v":8)
+Compiling module 'HyperRAM_Memory_Interface_Top'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3735)
+Compiling module '**'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX1998) : Net '**' does not have a driver("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+Compiling module 'syn_gen'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\syn_code\syn_gen.v":1)
+Compiling module 'TMDS_PLLVR'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\gowin_pllvr\TMDS_PLLVR.v":9)
+Compiling module 'DVI_TX_Top'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\dvi_tx\dvi_tx.v":1048)
+Compiling module '**'("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\dvi_tx\dvi_tx.v":1047)
+NOTE  (EX0101) : Current top module is "video_top"
+WARN  (EX0211) : The output port "rd_data[10]" of module "~hpram_wd.HyperRAM_Memory_Interface_Top_" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "rd_data[5]" of module "~hpram_wd.HyperRAM_Memory_Interface_Top_" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "rd_data[10]" of module "~hpram_lane.HyperRAM_Memory_Interface_Top__Z1" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "rd_data[5]" of module "~hpram_lane.HyperRAM_Memory_Interface_Top__Z1" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+WARN  (EX0211) : The output port "addr_d[19]" of module "~hpram_init.HyperRAM_Memory_Interface_Top_" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\hyperram_memory_interface\hyperram_memory_interface.v":3734)
+[5%] Running netlist conversion ...
+WARN  (CV0020) : Input PIXDATA[1:0] is unused("C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\video_top.v":17)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\gwsynthesis\sobel_edge.vg" completed
+[100%] Generate report file "C:\Users\Dharani Sundharam\Desktop\FPGA\sobel_pipeline\impl\gwsynthesis\sobel_edge_syn.rpt.html" completed
 GowinSynthesis finish
