@@ -1,18 +1,18 @@
 [
  {
   "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/line_buffer.v",
-  "InstLine" : 56,
+  "InstLine" : 55,
   "InstName" : "line_buffer",
   "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/line_buffer.v",
-  "ModuleLine" : 56,
+  "ModuleLine" : 55,
   "ModuleName" : "line_buffer"
  },
  {
   "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/sobel_calc.v",
-  "InstLine" : 32,
+  "InstLine" : 31,
   "InstName" : "sobel_calc",
   "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/sobel_calc.v",
-  "ModuleLine" : 32,
+  "ModuleLine" : 31,
   "ModuleName" : "sobel_calc"
  },
  {
@@ -33,15 +33,15 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 189,
+    "InstLine" : 191,
     "InstName" : "u_Reset_Sync",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "ModuleLine" : 471,
+    "ModuleLine" : 473,
     "ModuleName" : "Reset_Sync"
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 196,
+    "InstLine" : 198,
     "InstName" : "u_OV2640_Controller",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/ov2640/OV2640_Controller.v",
     "ModuleLine" : 1,
@@ -67,7 +67,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 232,
+    "InstLine" : 234,
     "InstName" : "u_blur",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/gaussian_blur.v",
     "ModuleLine" : 43,
@@ -75,7 +75,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 249,
+    "InstLine" : 251,
     "InstName" : "u_sobel_dir",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/sobel_directional.v",
     "ModuleLine" : 27,
@@ -83,7 +83,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 266,
+    "InstLine" : 268,
     "InstName" : "u_nms",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/nms_thinning.v",
     "ModuleLine" : 17,
@@ -91,7 +91,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 286,
+    "InstLine" : 288,
     "InstName" : "u_overlay",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_overlay.v",
     "ModuleLine" : 15,
@@ -99,15 +99,15 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 310,
+    "InstLine" : 312,
     "InstName" : "key_flag_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "ModuleLine" : 490,
+    "ModuleLine" : 494,
     "ModuleName" : "key_flag"
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 319,
+    "InstLine" : 321,
     "InstName" : "Video_Frame_Buffer_Top_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_frame_buffer/video_frame_buffer.v",
     "ModuleLine" : 3014,
@@ -125,7 +125,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 351,
+    "InstLine" : 353,
     "InstName" : "GW_PLLVR_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/gowin_pllvr/GW_PLLVR.v",
     "ModuleLine" : 8,
@@ -133,7 +133,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 358,
+    "InstLine" : 360,
     "InstName" : "HyperRAM_Memory_Interface_Top_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/hyperram_memory_interface/hyperram_memory_interface.v",
     "ModuleLine" : 3735,
@@ -151,7 +151,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 383,
+    "InstLine" : 385,
     "InstName" : "syn_gen_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/syn_code/syn_gen.v",
     "ModuleLine" : 1,
@@ -159,7 +159,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 435,
+    "InstLine" : 437,
     "InstName" : "TMDS_PLLVR_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/gowin_pllvr/TMDS_PLLVR.v",
     "ModuleLine" : 9,
@@ -167,7 +167,7 @@
    },
    {
     "InstFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_top.v",
-    "InstLine" : 452,
+    "InstLine" : 454,
     "InstName" : "DVI_TX_Top_inst",
     "ModuleFile" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/dvi_tx/dvi_tx.v",
     "ModuleLine" : 1048,

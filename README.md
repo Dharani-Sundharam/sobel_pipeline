@@ -123,3 +123,13 @@ To prevent the video frame from skewing diagonally, the `HREF` and `VSYNC` signa
 4. Run **Place & Route** (`F8`) to map the design to the GW1NSR-LV4C hardware limits.
 5. Open the **Programmer** and burn the generated `.fs` bitstream to the FPGA's SRAM or Flash.
 6. Look at your HDMI monitor to see the HUD!
+
+---
+
+## 🖼️ Results / Demo
+
+The images below show the Sci-Fi HUD AR Edge Pipeline running live on the Tang Nano 4K, capturing real-time neon-colored edge detection output on the HDMI display.
+
+![Sci-Fi HUD AR Edge Detection Output - Image 1](image1%20(1).jpeg)
+
+![Sci-Fi HUD AR Edge Detection Output - Image 2](image1%20(2).jpeg)

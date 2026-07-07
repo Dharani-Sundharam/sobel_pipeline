@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Module name="video_top" Register="31" Lut="89" T_Register="1479(31)" T_Alu="405(0)" T_Lut="2022(89)" T_Bsram="10(0)">
- <SubModule name="testpattern_inst" Register="77" Lut="110" T_Register="77(77)" T_Lut="110(110)"/>
- <SubModule name="u_Reset_Sync" Register="4" Alu="4" Lut="2" T_Register="4(4)" T_Alu="4(4)" T_Lut="2(2)"/>
- <SubModule name="u_OV2640_Controller" T_Register="82(0)" T_Alu="8(0)" T_Lut="94(0)" T_Bsram="1(0)">
+<Module name="video_top" Register="31" Lut="91" T_Register="1483(31)" T_Alu="408(0)" T_Lut="1986(91)" T_Bsram="10(0)">
+ <SubModule name="testpattern_inst" Register="77" Lut="109" T_Register="77(77)" T_Lut="109(109)"/>
+ <SubModule name="u_Reset_Sync" Register="8" Alu="7" Lut="5" T_Register="8(8)" T_Alu="7(7)" T_Lut="5(5)"/>
+ <SubModule name="u_OV2640_Controller" T_Register="82(0)" T_Alu="8(0)" T_Lut="93(0)" T_Bsram="1(0)">
   <SubModule name="LUT" Register="9" Alu="8" Lut="1" Bsram="1" T_Register="9(9)" T_Alu="8(8)" T_Lut="1(1)" T_Bsram="1(1)"/>
-  <SubModule name="I2C" Register="73" Lut="93" T_Register="73(73)" T_Lut="93(93)"/>
+  <SubModule name="I2C" Register="73" Lut="92" T_Register="73(73)" T_Lut="92(92)"/>
  </SubModule>
  <SubModule name="u_blur" Register="107" Alu="72" Lut="46" Bsram="2" T_Register="107(107)" T_Alu="72(72)" T_Lut="46(46)" T_Bsram="2(2)"/>
- <SubModule name="u_sobel_dir" Register="136" Alu="41" Lut="339" Bsram="2" T_Register="136(136)" T_Alu="41(41)" T_Lut="339(339)" T_Bsram="2(2)"/>
+ <SubModule name="u_sobel_dir" Register="136" Alu="41" Lut="301" Bsram="2" T_Register="136(136)" T_Alu="41(41)" T_Lut="301(301)" T_Bsram="2(2)"/>
  <SubModule name="u_nms" Register="43" Alu="16" Lut="8" T_Register="43(43)" T_Alu="16(16)" T_Lut="8(8)"/>
  <SubModule name="u_overlay" Register="5" Lut="6" T_Register="5(5)" T_Lut="6(6)"/>
- <SubModule name="key_flag_inst" Register="32" Lut="63" T_Register="32(32)" T_Lut="63(63)"/>
+ <SubModule name="key_flag_inst" Register="32" Lut="64" T_Register="32(32)" T_Lut="64(64)"/>
  <SubModule name="Video_Frame_Buffer_Top_inst" Register="441" Alu="86" Lut="418" Bsram="4" T_Register="441(441)" T_Alu="86(86)" T_Lut="418(418)" T_Bsram="4(4)"/>
  <SubModule name="GW_PLLVR_inst"/>
  <SubModule name="HyperRAM_Memory_Interface_Top_inst" Register="413" Alu="110" Lut="555" Bsram="1" T_Register="413(413)" T_Alu="110(110)" T_Lut="555(555)" T_Bsram="1(1)"/>
- <SubModule name="syn_gen_inst" Register="35" Lut="75" T_Register="35(35)" T_Lut="75(75)"/>
+ <SubModule name="syn_gen_inst" Register="35" Lut="73" T_Register="35(35)" T_Lut="73(73)"/>
  <SubModule name="TMDS_PLLVR_inst"/>
  <SubModule name="DVI_TX_Top_inst" Register="73" Alu="68" Lut="217" T_Register="73(73)" T_Alu="68(68)" T_Lut="217(217)"/>
 </Module>

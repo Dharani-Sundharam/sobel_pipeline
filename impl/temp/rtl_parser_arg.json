@@ -26,6 +26,10 @@
    "Type" : "verilog"
   },
   {
+   "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/nms_thinning.v",
+   "Type" : "verilog"
+  },
+  {
    "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/ov2640/I2C_Interface.v",
    "Type" : "verilog"
   },
@@ -38,15 +42,11 @@
    "Type" : "verilog"
   },
   {
+   "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/sobel_calc.v",
+   "Type" : "verilog"
+  },
+  {
    "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/sobel_directional.v",
-   "Type" : "verilog"
-  },
-  {
-   "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/nms_thinning.v",
-   "Type" : "verilog"
-  },
-  {
-   "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_overlay.v",
    "Type" : "verilog"
   },
   {
@@ -62,7 +62,7 @@
    "Type" : "verilog"
   },
   {
-   "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/sobel_calc.v",
+   "Path" : "C:/Users/Dharani Sundharam/Desktop/FPGA/sobel_pipeline/video_overlay.v",
    "Type" : "verilog"
   },
   {
